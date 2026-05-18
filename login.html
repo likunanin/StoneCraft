@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        if (localStorage.getItem('stonecraft_session') === 'active') {
+            window.location.href = 'index.html';
+        }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StoneCraft - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="login-body">
+
+    <header>
+        <div class="container nav">
+            <h2 class="logo">StoneCraft</h2>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="stones.html">Stones</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="login-container">
+        <div class="login-card">
+            <h2>StoneCraft</h2>
+            <p>Please login to access the shop</p>
+            
+            <form id="login-form">
+                <div class="input-group">
+                    <label>Username</label>
+                    <input type="text" id="username" required placeholder="Username">
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="password" required placeholder="Password">
+                </div>
+                <button type="submit" class="login-btn">Sign In</button>
+                <div id="login-error" class="error-msg">Invalid username or password!</div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-left">
+                <h3>StoneCraft</h3>
+                <p>Handmade stones for your home and soul.</p>
+            </div>
+            <div class="footer-right">
+                <p>Follow us:</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="footer-bottom">© 2026 StoneCraft</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
